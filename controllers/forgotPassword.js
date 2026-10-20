@@ -47,7 +47,7 @@ const forgotPassword = async (req, res) => {
       from: process.env.EMAIL,
       to: `${roll}@iitb.ac.in`,
       subject: "NSS App Password Reset OTP",
-      text: `Your OTP for password reset is ${otp}. This OTP is valid for 5 minutes.`,
+      text: `Your OTP is ${otp}. This OTP is valid for 5 minutes.`,
     });
 
     res.json({
