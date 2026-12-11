@@ -31,6 +31,7 @@ const initDatabase = async () => {
                 AA VARCHAR(10) NOT NULL,
                 remarks VARCHAR(100) NOT NULL,
                 department VARCHAR(255) NOT NULL,
+                sem VARCHAR(20) NOT NULL,
                 PRIMARY KEY (name, date)
             ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
         `);
